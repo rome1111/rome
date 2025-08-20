@@ -1,5 +1,5 @@
 # About Me
-Hello! I'm Rome, currently taking "The Odin Project". I graduated in Our Lady of Fatima University Antipolo with a degree of Bachelor of Science in Information Technology. I'm taking "The Odin Project" to enhance my skills in Web Development because my background leans more toward graphics and design.
+Hello! I'm Rome, currently taking "The Odin Project". I graduated in Our Lady of Fatima University Antipolo with a degree of Bachelor of Science in Information Technology. I'm taking "The Odin Project" to learn and enhance my skills in programming esp. Web Development because my background leans more toward graphics and design.
 
 # Hobbies
 Graphic Design
